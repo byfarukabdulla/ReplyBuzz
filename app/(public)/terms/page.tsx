@@ -144,7 +144,7 @@ export default function TermsOfServicePage() {
                 <section>
                     <h2 className="text-2xl font-bold text-slate-900 mb-4">15. Contact</h2>
                     <p className="mb-4">For legal or support matters, please contact us through the official website contact form.</p>
-                    <p className="text-sm text-slate-500">&copy; 2026 ReplyBuzz. All rights reserved.</p>
+                    <p className="text-sm text-slate-500">&copy; 2026 - Present ReplyBuzz. All rights reserved.</p>
                 </section>
             </div>
         </div>

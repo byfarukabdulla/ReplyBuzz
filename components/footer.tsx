@@ -42,7 +42,7 @@ export function Footer() {
                 </div>
 
                 <div className="mt-12 pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
-                    <p>© {new Date().getFullYear()} ReplyBuzz. All rights reserved.</p>
+                    <p>© 2026 - Present ReplyBuzz. All rights reserved.</p>
                 </div>
             </div>
         </footer>

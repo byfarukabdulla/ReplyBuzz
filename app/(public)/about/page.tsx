@@ -55,7 +55,7 @@ export default function AboutPage() {
                         </a>
                         .
                     </p>
-                    <p className="mt-6 text-sm text-slate-500">© 2026 ReplyBuzz. All rights reserved.</p>
+                    <p className="mt-6 text-sm text-slate-500">© 2026 - Present ReplyBuzz. All rights reserved.</p>
                 </div>
             </div>
         </div>
