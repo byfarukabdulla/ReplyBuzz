@@ -9,15 +9,14 @@
 
 # 🚀 ReplyBuzz: The Future of Local SEO Automation
 
+> **📅 Last Updated:** `12-12-2026` | **🏷️ Release:** `v1.3.1`
+>
 > **📢 Notice: Why is this open-sourced?** 
 > I decided to open-source this project because I was unable to get approval for the Google Business Profile (GBP) API from Google. The entire frontend application is 100% complete and ready to use! Only the backend functionality has been removed. Feel free to explore the code, use the UI as inspiration for your own SaaS projects, or fork it to build your own backend on top of it.
 > 
-> **🌐 Free Domain Available:** I purchased the domain **replybuzz.online** in 2025. If anyone wants to take over this project and use the domain before it expires, [contact me here](https://farukhetro.vercel.app/contact) and I will transfer it to you completely free of charge!
+> **🌐 Domain Status:** The domain **replybuzz.online** (purchased in 2025) has now expired. If you'd like to reach out regarding this project, [contact me here](https://byfarukabdulla.vercel.app/contact).
 >
 > **💡 Hosting Tip:** For the smoothest user experience, I recommend hosting the landing page on your root domain (e.g., `domain.com`) and the main dashboard application on a subdomain (e.g., `app.domain.com`).
-> 
-> **❤️ Support:** If you found this codebase helpful or inspiring, I would love your support!  
-> [**Support me on PayPal ☕**](https://www.paypal.com/paypalme/arifpayment)
 
 ReplyBuzz is an intelligent, automation-first platform designed to supercharge your Google Business Profile (GBP) engagement. By leveraging advanced Artificial Intelligence, ReplyBuzz generates professional, context-aware replies to customer reviews and crafts SEO-optimized blog posts on autopilot. Our mission is to reduce manual administrative work while significantly improving your local business reputation, discoverability, and customer trust.
 
@@ -101,12 +100,7 @@ We believe in empowering the user. You are always in the driver's seat. The dash
 
 ## 💳 Flexible Pricing Models
 
-ReplyBuzz offers flexible, highly transparent pricing tailored to both the Indian and International markets, providing significant discounts for long-term yearly commitments.
-
-### India Pricing 🇮🇳
-- **Starter (1 Location):** ₹499/month | ₹4,999/year
-- **Growth (3 Locations):** ₹1,299/month | ₹12,999/year
-- **Agency (10 Locations):** ₹2,999/month | ₹29,999/year
+ReplyBuzz offers flexible, highly transparent pricing with significant discounts for long-term yearly commitments.
 
 ### International Pricing 🌐
 - **Starter (1 Location):** $9.99/month | $99.99/year
@@ -115,7 +109,6 @@ ReplyBuzz offers flexible, highly transparent pricing tailored to both the India
 
 ### Secure Payment Gateways
 Security and reliability in billing are paramount.
-- **India:** Transactions are powered by **Razorpay**, providing seamless, secure domestic processing.
 - **International:** Global subscriptions are handled securely via **PayPal**.
 
 <p align="center">
@@ -189,6 +182,5 @@ This project is now open-sourced under the [MIT License](LICENSE). You are free 
 ---
 <div align="center">
   <i>Built with ❤️ by Md Faruk Abdulla</i><br><br>
-  <b><a href="https://www.paypal.com/paypalme/arifpayment">☕ Support my work on PayPal</a></b><br><br>
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=400&height=40&lines=Thank+You+For+Reading!;We+Value+Your+Support" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=F59E0B&center=true&vCenter=true&width=400&height=40&lines=Thank+You+For+Reading!" alt="Typing SVG" />
 </div>

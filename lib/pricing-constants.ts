@@ -7,11 +7,9 @@ export type PricingPlan = {
     highlight?: boolean;
     prices: {
         monthly: {
-            INR: number;
             USD: number;
         };
         yearly: {
-            INR: number;
             USD: number;
         };
     };
@@ -36,11 +34,9 @@ export const PRICING_PLANS: PricingPlan[] = [
         ],
         prices: {
             monthly: {
-                INR: 399,
                 USD: 9.99,
             },
             yearly: {
-                INR: 2999,
                 USD: 79.99,
             },
         },
@@ -64,11 +60,9 @@ export const PRICING_PLANS: PricingPlan[] = [
         ],
         prices: {
             monthly: {
-                INR: 999,
                 USD: 19.99,
             },
             yearly: {
-                INR: 7999,
                 USD: 159.99,
             },
         },
@@ -92,11 +86,9 @@ export const PRICING_PLANS: PricingPlan[] = [
         ],
         prices: {
             monthly: {
-                INR: 2499,
                 USD: 49.99,
             },
             yearly: {
-                INR: 19999,
                 USD: 399.99,
             },
         },
@@ -119,11 +111,9 @@ export const PRICING_PLANS: PricingPlan[] = [
         ],
         prices: {
             monthly: {
-                INR: 0,
                 USD: 0,
             },
             yearly: {
-                INR: 0,
                 USD: 0,
             },
         },

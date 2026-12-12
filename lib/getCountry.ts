@@ -11,10 +11,9 @@ export async function getCountry() {
 }
 
 /**
- * Determines the currency based on the country code.
+ * Determines the currency.
  * Only works in Server Components or Server Actions.
  */
-export async function getCurrency() {
-    const country = await getCountry();
-    return country === "IN" ? "INR" : "USD";
+export async function getCurrency(): Promise<"USD"> {
+    return "USD";
 }

@@ -3,7 +3,7 @@
 import { Loader2 } from "lucide-react";
 
 interface PricingProps {
-    initialCurrency?: "USD" | "INR";
+    initialCurrency?: "USD";
     isDashboard?: boolean;
 }
 

@@ -5,25 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Pricing } from "@/components/pricing";
 import { CreditCard, CheckCircle2 } from "lucide-react";
 import { PRICING_PLANS } from "@/lib/pricing-constants";
-import { formatPrice, getRegionFromCountry } from "@/lib/utils";
-import { useEffect, useState } from "react";
+import { formatPrice } from "@/lib/utils";
 
 interface BillingClientProps {
-    initialCurrency: "USD" | "INR";
+    initialCurrency: "USD";
 }
 
 export default function BillingClient({ initialCurrency }: BillingClientProps) {
-    const [currency, setCurrency] = useState<"USD" | "INR">(initialCurrency);
-
-    useEffect(() => {
-        const htmlDataCountry = document.documentElement.getAttribute('data-country');
-
-        if (initialCurrency === "USD") {
-            if (htmlDataCountry === "IN") {
-                setCurrency("INR");
-            }
-        }
-    }, [initialCurrency]);
+    const currency = initialCurrency;
 
     const growthPlan = PRICING_PLANS.find(p => p.id === "growth")!;
     const yearlyPrice = growthPlan.prices.yearly[currency];
@@ -46,7 +35,7 @@ export default function BillingClient({ initialCurrency }: BillingClientProps) {
                             <CardDescription>Your plan renews on Oct 24, 2027.</CardDescription>
                         </CardHeader>
                         <CardContent>
-                            <div className="text-4xl font-extrabold mb-4">{formatPrice(yearlyPrice, currency === "INR" ? "IN" : "INTL")}<span className="text-lg text-muted-foreground font-normal">/year</span></div>
+                            <div className="text-4xl font-extrabold mb-4">{formatPrice(yearlyPrice, "INTL")}<span className="text-lg text-muted-foreground font-normal">/year</span></div>
                             <ul className="space-y-2 text-sm">
                                 {growthPlan.features.map((feature, i) => (
                                     <li key={i} className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-primary" /> {feature}</li>
